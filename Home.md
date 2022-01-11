@@ -1,1 +1,1 @@
-this is wiki, which doesnt need any content because this is MY WEBSITE GO TO https://github.com/coffeebank/moonrise/wiki FOR WIKI.
+this is wiki, which doesnt need any content because this is NOT MOONRISE GO TO https://github.com/coffeebank/moonrise/wiki FOR WIKI.
